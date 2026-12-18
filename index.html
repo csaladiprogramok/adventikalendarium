@@ -87,6 +87,21 @@ body:before{animation:gateStars 8s ease-in-out infinite alternate;background-ima
 .door.ablak-nyitott.special .num,.door.ablak-nyitott.special .symbol{color:#fff4e5}
 .door.ablak-nyitott .flourish{width:30%;margin-right:8%}
 .door.ablak-nyitott:after{display:none}
+/* December 24. – kattintható, 16:9 arányú képgaléria */
+.dec24-gallery{display:grid;gap:12px;margin:18px 0 0}
+.dec24-gallery img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#e9dfcf;border-radius:8px}
+.dec24-gallery .gallery-cover{position:relative;display:block;width:100%;border:0;padding:0;background:transparent;cursor:pointer;border-radius:8px;font:inherit;color:inherit;text-align:center}
+.dec24-gallery .gallery-cover:focus-visible{outline:3px solid #a77c46;outline-offset:4px}
+.dec24-gallery .gallery-hint{display:block;font-size:13px;margin:6px 0}
+.dec24-gallery .gallery-cover:disabled{opacity:1;cursor:default}
+.dec24-preview-hint{text-align:center;font-size:13px;margin:6px 0}
+.dec24-gallery .gallery-more{display:grid;gap:12px}
+.dec24-gallery .gallery-more[hidden]{display:none}
+.door.dec24-preview{isolation:isolate;opacity:1!important;filter:none;background:#142922;animation:rise .65s ease-out both!important}
+.door.dec24-preview .dec24-preview-image{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:contain;border-radius:7px;z-index:-1}
+.door.dec24-preview .symbol,.door.dec24-preview .flourish{visibility:hidden}
+.door.dec24-preview .num{position:absolute;right:9px;bottom:8px;line-height:1;padding:4px 7px;border-radius:6px;background:#75272cde;color:#fff4e5;z-index:3;font-size:20px}
+.door.dec24-preview:after{display:none}
 </style></head><body class="locked"><main class="wrap" id="main" inert><header class="hero"><h1>CSALÁDI ADVENTI KALENDÁRIUM</h1><div class="year">2026</div><svg class="ornament" viewBox="0 0 340 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#D7B675" fill="none" stroke-linecap="round" stroke-width="1.5"><path d="M14 32 H326"/><path d="M34 32 l-11 -12 M46 32 l-12 12 M58 32 l-12 -16 M70 32 l-12 15 M82 32 l-12 -16 M94 32 l-12 15 M106 32 l-10 -12"/><path d="M306 32 l11 -12 M294 32 l12 12 M282 32 l12 -16 M270 32 l12 15 M258 32 l12 -16 M246 32 l12 15 M234 32 l10 -12"/><path d="M170 9 V55 M147 32 H193 M154 16 L186 48 M186 16 L154 48"/><path d="M170 9 l-5 6 M170 9 l5 6 M170 55 l-5 -6 M170 55 l5 -6 M147 32 l6 -5 M147 32 l6 5 M193 32 l-6 -5 M193 32 l-6 5"/></g><g fill="#F3DDAA"><circle cx="170" cy="32" r="3"/><path d="M124 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/><path d="M216 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/></g></svg><p>Egy kép, amit megőriztünk.<br>Egy történet, amit nem szeretnénk elfelejteni.</p></header><section class="hero adv-only" aria-label="Adventi gyertyák"><svg viewBox="0 0 340 90" class="adv-art" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="main-adv-title"><defs><linearGradient id="main-adv-p"><stop stop-color="#553078"/><stop offset=".5" stop-color="#9b6ac1"/><stop offset="1" stop-color="#613885"/></linearGradient><linearGradient id="main-adv-r"><stop stop-color="#b65b80"/><stop offset=".5" stop-color="#eda6bd"/><stop offset="1" stop-color="#b65b80"/></linearGradient><radialGradient id="main-adv-g"><stop stop-color="#ffcd69" stop-opacity=".4"/><stop offset="1" stop-color="#ffcd69" stop-opacity="0"/></radialGradient></defs><text id="main-adv-title" x="170" y="12" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#f4d99e" text-anchor="middle">ÁLDOTT ADVENTI KÉSZÜLŐDÉST!</text><g transform="translate(0 3)"><g data-flame="0" style="display:none"><circle cx="55" cy="26" r="18" fill="url(#main-adv-g)"/><path d="M 55 16 Q 65 27 55 33 Q 46 27 55 16" fill="#ffb63c"/><path d="M 55 23 Q 59 29 55 31 Q 51 29 55 23" fill="#fff3ba"/></g><rect x="54" y="32" width="2" height="5" fill="#42342d"/><rect x="45" y="36" width="20" height="38" rx="3" fill="url(#main-adv-p)"/><ellipse cx="55" cy="37" rx="10" ry="3" fill="#b58bd3"/><text data-label="0" x="55" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">HIT</text><g data-flame="1" style="display:none"><circle cx="132" cy="26" r="18" fill="url(#main-adv-g)"/><path d="M 132 16 Q 142 27 132 33 Q 123 27 132 16" fill="#ffb63c"/><path d="M 132 23 Q 136 29 132 31 Q 128 29 132 23" fill="#fff3ba"/></g><rect x="131" y="32" width="2" height="5" fill="#42342d"/><rect x="122" y="36" width="20" height="38" rx="3" fill="url(#main-adv-p)"/><ellipse cx="132" cy="37" rx="10" ry="3" fill="#b58bd3"/><text data-label="1" x="132" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">REMÉNY</text><g data-flame="2" style="display:none"><circle cx="209" cy="26" r="18" fill="url(#main-adv-g)"/><path d="M 209 16 Q 219 27 209 33 Q 200 27 209 16" fill="#ffb63c"/><path d="M 209 23 Q 213 29 209 31 Q 205 29 209 23" fill="#fff3ba"/></g><rect x="208" y="32" width="2" height="5" fill="#42342d"/><rect x="199" y="36" width="20" height="38" rx="3" fill="url(#main-adv-r)"/><ellipse cx="209" cy="37" rx="10" ry="3" fill="#efb1c6"/><text data-label="2" x="209" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">ÖRÖM</text><g data-flame="3" style="display:none"><circle cx="286" cy="26" r="18" fill="url(#main-adv-g)"/><path d="M 286 16 Q 296 27 286 33 Q 277 27 286 16" fill="#ffb63c"/><path d="M 286 23 Q 290 29 286 31 Q 282 29 286 23" fill="#fff3ba"/></g><rect x="285" y="32" width="2" height="5" fill="#42342d"/><rect x="276" y="36" width="20" height="38" rx="3" fill="url(#main-adv-p)"/><ellipse cx="286" cy="37" rx="10" ry="3" fill="#b58bd3"/><text data-label="3" x="286" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">SZERETET</text></g></svg><svg class="karacsonyi-idezet" viewBox="0 0 340 66" role="img" aria-label="Ady Endre: Karácsony – Harang csendül" xmlns="http://www.w3.org/2000/svg"><g fill="#f4d99e" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-style="italic"><text x="170" y="19" textLength="330" lengthAdjust="spacingAndGlyphs">„ Harang csendül, ének zendül, messze zsong a hálaének</text><text x="170" y="36" textLength="330" lengthAdjust="spacingAndGlyphs">Az én kedves kis falumban karácsonykor magába száll minden lélek. ”</text></g><text x="170" y="53" fill="#e9d5ac" text-anchor="middle" font-family="Georgia,serif" font-size="10">Ady Endre: Karácsony – Harang csendül</text></svg><svg aria-hidden="true" viewBox="-18 -9 36 31" style="position:absolute;left:4px;top:50%;transform:translateY(-50%);width:auto;height:50%;aspect-ratio:36/31;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><path d="M-2 2 L-9 19 L-3 15 L0 21 L3 5 M2 2 L9 19 L3 15 L0 21 L-3 5" fill="#a91f32" stroke="#e46a70" stroke-width=".6"/><path d="M0 0 C-8 -11 -17 -11 -15 -1 C-14 6 -7 5 0 2 C7 5 14 6 15 -1 C17 -11 8 -11 0 0Z" fill="#c52d40" stroke="#f18a86" stroke-width=".8"/><path d="M-12 -4 Q-7 -5 -2 0 M12 -4 Q7 -5 2 0" fill="none" stroke="#841b2b" stroke-width="1.3"/><rect x="-3" y="-3" width="6" height="7" rx="2" fill="#e64b53" stroke="#f4a19a" stroke-width=".6"/></svg><svg aria-hidden="true" viewBox="-18 -9 36 31" style="position:absolute;right:4px;top:50%;transform:translateY(-50%);width:auto;height:50%;aspect-ratio:36/31;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><path d="M-2 2 L-9 19 L-3 15 L0 21 L3 5 M2 2 L9 19 L3 15 L0 21 L-3 5" fill="#a91f32" stroke="#e46a70" stroke-width=".6"/><path d="M0 0 C-8 -11 -17 -11 -15 -1 C-14 6 -7 5 0 2 C7 5 14 6 15 -1 C17 -11 8 -11 0 0Z" fill="#c52d40" stroke="#f18a86" stroke-width=".8"/><path d="M-12 -4 Q-7 -5 -2 0 M12 -4 Q7 -5 2 0" fill="none" stroke="#841b2b" stroke-width="1.3"/><rect x="-3" y="-3" width="6" height="7" rx="2" fill="#e64b53" stroke="#f4a19a" stroke-width=".6"/></svg></section><div class="grid" id="grid"></div><p class="foot">Szeretettel, a családnak ♥</p></main>
 <div class="overlay" id="overlay"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="close" id="close" aria-label="Bezárás">×</button><h2 id="modal-title"></h2><div class="photo" id="photo"></div><p class="story" id="modal-story"></p><div id="media-holder"></div></section></div>
 <div id="gate" role="dialog" aria-modal="true" aria-label="Családi belépés"><section class="panel"><header class="hero"><h1>CSALÁDI ADVENTI KALENDÁRIUM</h1><div class="year">2026</div><svg class="ornament" viewBox="0 0 340 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#D7B675" fill="none" stroke-linecap="round" stroke-width="1.5"><path d="M14 32 H326"/><path d="M34 32 l-11 -12 M46 32 l-12 12 M58 32 l-12 -16 M70 32 l-12 15 M82 32 l-12 -16 M94 32 l-12 15 M106 32 l-10 -12"/><path d="M306 32 l11 -12 M294 32 l12 12 M282 32 l12 -16 M270 32 l12 15 M258 32 l12 -16 M246 32 l12 15 M234 32 l10 -12"/><path d="M170 9 V55 M147 32 H193 M154 16 L186 48 M186 16 L154 48"/><path d="M170 9 l-5 6 M170 9 l5 6 M170 55 l-5 -6 M170 55 l5 -6 M147 32 l6 -5 M147 32 l6 5 M193 32 l-6 -5 M193 32 l-6 5"/></g><g fill="#F3DDAA"><circle cx="170" cy="32" r="3"/><path d="M124 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/><path d="M216 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/></g></svg><p>Egy kép, amit megőriztünk.<br>Egy történet, amit nem szeretnénk elfelejteni.</p></header><section class="hero adv-only" aria-label="Adventi gyertyák"><svg viewBox="0 0 340 90" class="adv-art" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="gate-adv-title"><defs><linearGradient id="gate-adv-p"><stop stop-color="#553078"/><stop offset=".5" stop-color="#9b6ac1"/><stop offset="1" stop-color="#613885"/></linearGradient><linearGradient id="gate-adv-r"><stop stop-color="#b65b80"/><stop offset=".5" stop-color="#eda6bd"/><stop offset="1" stop-color="#b65b80"/></linearGradient><radialGradient id="gate-adv-g"><stop stop-color="#ffcd69" stop-opacity=".4"/><stop offset="1" stop-color="#ffcd69" stop-opacity="0"/></radialGradient></defs><text id="gate-adv-title" x="170" y="12" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#f4d99e" text-anchor="middle">ÁLDOTT ADVENTI KÉSZÜLŐDÉST!</text><g transform="translate(0 3)"><g data-flame="0" style="display:none"><circle cx="55" cy="26" r="18" fill="url(#gate-adv-g)"/><path d="M 55 16 Q 65 27 55 33 Q 46 27 55 16" fill="#ffb63c"/><path d="M 55 23 Q 59 29 55 31 Q 51 29 55 23" fill="#fff3ba"/></g><rect x="54" y="32" width="2" height="5" fill="#42342d"/><rect x="45" y="36" width="20" height="38" rx="3" fill="url(#gate-adv-p)"/><ellipse cx="55" cy="37" rx="10" ry="3" fill="#b58bd3"/><text data-label="0" x="55" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">HIT</text><g data-flame="1" style="display:none"><circle cx="132" cy="26" r="18" fill="url(#gate-adv-g)"/><path d="M 132 16 Q 142 27 132 33 Q 123 27 132 16" fill="#ffb63c"/><path d="M 132 23 Q 136 29 132 31 Q 128 29 132 23" fill="#fff3ba"/></g><rect x="131" y="32" width="2" height="5" fill="#42342d"/><rect x="122" y="36" width="20" height="38" rx="3" fill="url(#gate-adv-p)"/><ellipse cx="132" cy="37" rx="10" ry="3" fill="#b58bd3"/><text data-label="1" x="132" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">REMÉNY</text><g data-flame="2" style="display:none"><circle cx="209" cy="26" r="18" fill="url(#gate-adv-g)"/><path d="M 209 16 Q 219 27 209 33 Q 200 27 209 16" fill="#ffb63c"/><path d="M 209 23 Q 213 29 209 31 Q 205 29 209 23" fill="#fff3ba"/></g><rect x="208" y="32" width="2" height="5" fill="#42342d"/><rect x="199" y="36" width="20" height="38" rx="3" fill="url(#gate-adv-r)"/><ellipse cx="209" cy="37" rx="10" ry="3" fill="#efb1c6"/><text data-label="2" x="209" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">ÖRÖM</text><g data-flame="3" style="display:none"><circle cx="286" cy="26" r="18" fill="url(#gate-adv-g)"/><path d="M 286 16 Q 296 27 286 33 Q 277 27 286 16" fill="#ffb63c"/><path d="M 286 23 Q 290 29 286 31 Q 282 29 286 23" fill="#fff3ba"/></g><rect x="285" y="32" width="2" height="5" fill="#42342d"/><rect x="276" y="36" width="20" height="38" rx="3" fill="url(#gate-adv-p)"/><ellipse cx="286" cy="37" rx="10" ry="3" fill="#b58bd3"/><text data-label="3" x="286" y="84" text-anchor="middle" fill="#e0e5df" font-family="Arial,sans-serif" font-size="9" font-weight="bold">SZERETET</text></g></svg><svg class="karacsonyi-idezet" viewBox="0 0 340 66" role="img" aria-label="Ady Endre: Karácsony – Harang csendül" xmlns="http://www.w3.org/2000/svg"><g fill="#f4d99e" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-style="italic"><text x="170" y="19" textLength="330" lengthAdjust="spacingAndGlyphs">„ Harang csendül, ének zendül, messze zsong a hálaének</text><text x="170" y="36" textLength="330" lengthAdjust="spacingAndGlyphs">Az én kedves kis falumban karácsonykor magába száll minden lélek. ”</text></g><text x="170" y="53" fill="#e9d5ac" text-anchor="middle" font-family="Georgia,serif" font-size="10">Ady Endre: Karácsony – Harang csendül</text></svg><svg aria-hidden="true" viewBox="-18 -9 36 31" style="position:absolute;left:4px;top:50%;transform:translateY(-50%);width:auto;height:50%;aspect-ratio:36/31;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><path d="M-2 2 L-9 19 L-3 15 L0 21 L3 5 M2 2 L9 19 L3 15 L0 21 L-3 5" fill="#a91f32" stroke="#e46a70" stroke-width=".6"/><path d="M0 0 C-8 -11 -17 -11 -15 -1 C-14 6 -7 5 0 2 C7 5 14 6 15 -1 C17 -11 8 -11 0 0Z" fill="#c52d40" stroke="#f18a86" stroke-width=".8"/><path d="M-12 -4 Q-7 -5 -2 0 M12 -4 Q7 -5 2 0" fill="none" stroke="#841b2b" stroke-width="1.3"/><rect x="-3" y="-3" width="6" height="7" rx="2" fill="#e64b53" stroke="#f4a19a" stroke-width=".6"/></svg><svg aria-hidden="true" viewBox="-18 -9 36 31" style="position:absolute;right:4px;top:50%;transform:translateY(-50%);width:auto;height:50%;aspect-ratio:36/31;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><path d="M-2 2 L-9 19 L-3 15 L0 21 L3 5 M2 2 L9 19 L3 15 L0 21 L-3 5" fill="#a91f32" stroke="#e46a70" stroke-width=".6"/><path d="M0 0 C-8 -11 -17 -11 -15 -1 C-14 6 -7 5 0 2 C7 5 14 6 15 -1 C17 -11 8 -11 0 0Z" fill="#c52d40" stroke="#f18a86" stroke-width=".8"/><path d="M-12 -4 Q-7 -5 -2 0 M12 -4 Q7 -5 2 0" fill="none" stroke="#841b2b" stroke-width="1.3"/><rect x="-3" y="-3" width="6" height="7" rx="2" fill="#e64b53" stroke="#f4a19a" stroke-width=".6"/></svg></section><h2>Belépés</h2><input id="pin" type="password" inputmode="none" maxlength="4" aria-label="Négyjegyű kód" autocomplete="off" readonly><div class="keys"><button type="button" data-key="1">1</button><button type="button" data-key="2">2</button><button type="button" data-key="3">3</button><button type="button" data-key="4">4</button><button type="button" data-key="5">5</button><button type="button" data-key="6">6</button><button type="button" data-key="7">7</button><button type="button" data-key="8">8</button><button type="button" data-key="9">9</button><button type="button" data-key="clear" aria-label="Törlés">×</button><button type="button" data-key="0">0</button><button type="button" data-key="back" aria-label="Visszatörlés">⌫</button></div><p id="gate-error" class="error" role="status"></p></section></div><script>
@@ -327,22 +342,103 @@ Azóta kinőttük a kis mikulásruhát, és már a csizmák is jóval nagyobbak 
 },
 19: {
     image: "kepek/dec19.jpg",
-    story: `A nagymamai szeretet – Gyermekkorunk legszebb pillanatai ❤️
+    story: `A nagymamai szeretet – Gyermekkorunk pillanatai ❤️
 
 Milyen szerencsések voltunk, hogy mindkét nagymamánkkal olyan sok időt tölthettünk együtt! Gyermekkorunk nyári szünetei elképzelhetetlenek voltak nélkülük. A hosszú, gondtalan nyári napok, a sok közös játék, a nevetések, a finom falatok és az együtt töltött délutánok mind-mind szép emlékként élnek bennünk. Akkor még nem tudtuk, milyen nagy ajándék az a rengeteg idő, türelem és szeretet, amit tőlük kaptunk.
 
-A nagymamák mellett valahogy mindig másképpen telt az idő. Több idő jutott a játékra, a beszélgetésre, és talán egy kicsivel több mindent is megengedtek nekünk. Az ő szeretetük, gondoskodásuk és féltő figyelmük is hozzájárult ahhoz, hogy ilyen szép és boldog gyermekkorunk lehetett. Ahogy telnek az évek, egyre inkább felértékelődnek ezek az emlékek. Ma már tudjuk, hogy azok az egyszerű, együtt töltött nyári napok életünk legértékesebb ajándékai közé tartoznak.
+A nagymamák mellett valahogy mindig másképpen telt az idő. Több idő jutott a játékra, a beszélgetésre, és talán egy kicsivel több mindent is megengedtek nekünk. Az ő szeretetük, gondoskodásuk és féltő figyelmük is hozzájárult ahhoz, hogy ilyen szép és boldog gyermekkorunk lehetett. Ahogy telnek az évek, egyre inkább felértékelődnek ezek az emlékek. Ma már tudjuk, hogy azok az egyszerű, együtt töltött nyári napok életünk értékes ajándékai közé tartoznak.
 
-Bárcsak egyetlen délutánra újra azok a kisgyerekek lehetnénk, akik gondtalanul játszottak a nagyikkal, és akiknek a nyári szünet még végtelennek tűnt. Akkor még nem gondoltunk arra, hogy egyszer mennyire fogunk vágyakozni ezek után az egyszerű, szeretettel teli pillanatok után. Ma már tudjuk, hogy nemcsak a gyermekkorunk volt szép, hanem azok tették igazán széppé, akik annyi szeretettel vettek körül bennünket. 
+Bárcsak egyetlen délutánra újra azok a kisgyerekek lehetnénk, akik gondtalanul játszottak a nagyikkal, és akiknek a nyári szünet még végtelennek tűnt. Akkor még nem gondoltunk arra, hogy egyszer mennyire fogunk vágyakozni ezek után az egyszerű, szeretettel teli pillanatok után. Ma már tudjuk, hogy nemcsak a gyermekkorunk volt szép, hanem azok tették igazán széppé, akik szeretettel vettek körül bennünket. 
 
 Bár az időt nem tudjuk visszaforgatni, a nagymamáink ölelésének melegét, hangjukat, mosolyukat és a velük töltött nyarak boldogságát örökre a szívünkben őrizzük. Mert egy darabka abból, akik ma vagyunk, az ő szeretetükből született. ❤️`,
     media: ""
 },
-  20: { image: "" },
-  21: { image: "" },
-  22: { image: "", story: "", media: "" },
-  23: { image: "" },
-  24: { image: "", story: "", media: "" }
+  20: {
+    image: "kepek/dec20.jpeg",
+    story: `Kakaós reggelek és pizsipartik 🎄
+
+A karácsonyi szünetben valahogy minden másképp alakult. A reggelek ráérősen indultak, nem kellett korán kelni, nem kellett sehová sietni. Ébredés után jöhetett a finom reggeli kakaó, természetesen a karácsonyi, hóemberes üvegekből.
+
+A kakaózás után következhetett egy kis tévézés, mesenézés, játék, az öltözködés pedig ráért később is. Sőt, néha még az is elmaradt, és a napból egy igazi, egész napos pizsiparti lett.
+
+A karácsonyi szünet a sok pihenésről, a lustálkodásról, a közös nevetésekről és az együtt töltött időről szólt. Ilyenkor még az órának sem volt különösebb jelentősége.
+
+Hiszen a karácsonyi szünetben a pizsama is ünnepi viselet, a kakaó is ünnepi ital, és a semmittevés is tökéletes program. ❤️`,
+    media: ""
+},
+
+21: {
+    image: "kepek/dec21.jpeg",
+    story: `Anya mellett minden egy kaland ❤️
+
+A gyermekkori élmények attól is különlegesek, hogy kivel lehet megélni őket. Anya nemcsak a hétköznapok gondoskodó szereplője volt, hanem a játékok, a bolondozások és a közös kalandok részese is.
+
+Legyen szó pancsolásról, kirándulásról vagy közös játékról, anya mellett mindig ott volt a biztonság érzése. Lehetett bátran felfedezni a világot, új dolgokat kipróbálni, nevetni és önfeledten gyereknek lenni.
+
+Ezek a közös élmények és apró pillanatok erősítették azt a különleges köteléket, amely egy édesanyát a gyermekeihez fűzi.
+
+Az évek múlásával a gyerekek felnőnek, a közös játékok megváltoznak, de az együtt megélt pillanatok emléke megmarad.
+
+Mert egy anya nemcsak utat mutat a világban, hanem egy darabon kézen fogva, nevetve és játszva együtt is járja azt a gyermekeivel. ❤️`,
+    media: ""
+},
+
+22: {
+    image: "kepek/dec22.jpg",
+    story: `Kéz a kézben, álomországban ❤️
+
+A kistestvér érkezésével a közös pihenések is egészen különlegesek lettek. A nagytesó odafeküdt a pici mellé, és még az elalváshoz is fontos volt a másik közelsége.
+
+Egy apró babakéz és egy óvó testvéri kéz találkozása. Nem kellettek szavak, mesék vagy játékok, elég volt egymás mellett lenni. A közös szundikálás a testvéri összetartozás egyik legkedvesebb pillanata lett.
+
+Milyen érdekes, hogy ekkora korkülönbséggel is megtalálták a közös nyelvet, pedig a legkisebb még beszélni sem tudott.
+
+A testvéri szeretethez ugyanis nem mindig kellenek szavak. Néha egyetlen kézfogás is mindent elmesél. ❤️`,
+    media: ""
+},
+
+23: {
+    image: "kepek/dec23.jpeg",
+    story: `Apa mellett bátran felfedezhető a világ ❤️
+
+A gyermekkori kalandokhoz hozzátartoznak azok a pillanatok is, amikor apa együtt játszik, nevet és bolondozik a gyermekeivel. Nemcsak óvó és gondoskodó szülő, hanem igazi társ a közös élményekben.
+
+Legyen szó pancsolásról, kirándulásról vagy egy új kihívásról, apa mellett bátrabban lehetett nekivágni az ismeretlennek. Az erős karok biztonságot nyújtottak, a közös játékok pedig önfeledt vidámságot hoztak a mindennapokba.
+
+Ezekből az együtt megélt pillanatokból épült a bizalom és az a különleges kötelék, amely egy édesapát a gyermekeihez fűzi.
+
+Az évek múlásával a gyerekek egyre önállóbbá válnak, de az apai szeretet, a bátorítás és a közös élmények emléke továbbra is elkíséri őket.
+
+Mert egy édesapa nemcsak megtanítja gyermekeit arra, hogyan álljanak meg a saját lábukon, hanem addig is örömmel merül el velük a gyerekkor világában. ❤️`,
+    media: ""
+},
+
+24: {
+    image: "kepek/dec24.jpg",
+    story: `Az első karácsony négyesben 🎄❤️
+
+2011 karácsonya különleges helyet foglal el a családi emlékek között. Ez volt az első olyan karácsony, amikor már négyen ünnepeltek a feldíszített fenyőfa mellett.
+
+Dorka még csak ismerkedett a karácsony varázsával, Kristóf viszont már izgatottan várhatta a Jézuska érkezését, a csillogó fényeket és a fa alatt megbújó ajándékokat.
+
+Az ünnepi napok a meghittségről, az együttlétről, a közös filmezésekről és a nagy pihenésekről szóltak. Ilyenkor háttérbe szorultak a hétköznapi teendők, és minden eddiginél fontosabbá vált a családdal töltött idő.
+
+Ez a fénykép egy új fejezet kezdetét is őrzi: az első közös karácsonyt négyesben, amelyet aztán még sok-sok együtt töltött ünnep fog követni.
+
+Abban az évben a legszebb ajándékot már nem a karácsonyfa alatt kellett keresni. Ott voltak egymás karjaiban.
+
+Mert a karácsony igazi varázsa nem abban rejlik, hogy mi kerül a fa alá, hanem abban, hogy kik állnak körülötte. ❤️
+
+Békés, boldog, szeretetben gazdag karácsonyt! 🎄✨`,
+    gallery: [
+        "kepek/ajandek.jpg",
+        "kepek/dec24_2.jpg",
+        "kepek/dec24_3.jpg",
+        "kepek/dec24_4.jpg",
+        "kepek/dec24_5.jpg"
+    ],
+    media: ""
+},
 };
 // ============================================================================
 //  ÉLES ÜZEM: a napok automatikusan, magyar idő szerint 00:00-kor nyílnak.
@@ -375,14 +471,28 @@ function napAllapot(d){
 // Független ablak-teszt: true = a december 25-i nyitott ablakok azonnal láthatók.
 const ABLAK_TESZT_MOD = false;
 function nyitottAblakMod(){return ABLAK_TESZT_MOD || Date.now()>=Date.parse('2026-12-25T00:00:00+01:00');}
+// A 24. ablakban az új galéria első képe ettől a magyar időponttól látható.
+function dec24Elozetes(){return Date.now()>=Date.parse('2027-12-18T00:00:00+01:00');}
 function ablakStilus(b,d){
+  if(d===24&&dec24Elozetes()&&NAPI_TARTALOM[24].gallery?.[0]){
+    const img=document.createElement('img');img.className='dec24-preview-image';img.alt='';img.src=NAPI_TARTALOM[24].gallery[0];
+    img.onerror=()=>{img.remove();b.classList.remove('dec24-preview');};
+    b.classList.add('dec24-preview');b.prepend(img);return;
+  }
   if(!nyitottAblakMod())return;
   b.classList.add('ablak-nyitott');
   const item=NAPI_TARTALOM[d]||{};
   if(item.image){const img=document.createElement('img');img.className='ablak-kep';img.alt='';img.src=item.image;img.onerror=()=>img.remove();b.prepend(img);}
   const szarny=document.createElement('span');szarny.className='ablak-szarny';szarny.setAttribute('aria-hidden','true');b.prepend(szarny);
 }
-function nyithato(d){return nyitottAblakMod() || TESZT_MOD || napAllapot(d)!=='future';}
+// A 24. ablak már december 18-tól nyitható, de a teljes tartalom csak szenteste napján jelenik meg.
+// Külön tesztmód kizárólag december 24-hez: true = teljes történet és galéria azonnal kipróbálható.
+const DEC24_TESZT_MOD = false; // Éles használathoz false.
+function dec24Megnyithato(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-18T00:00:00+01:00');}
+function dec24Teljes(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-24T00:00:00+01:00');}
+function dec24Kattinthato(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-24T10:00:00+01:00');}
+function dec24KattintasSzoveg(){return dec24Kattinthato()?'Kattints a képre az ajándékok megtekintéséhez!':' December 24. - én kattints a képre az ajándékok megtekintéséhez!';}
+function nyithato(d){return (d===24&&dec24Megnyithato()) || nyitottAblakMod() || TESZT_MOD || napAllapot(d)!=='future';}
 function render(){grid.replaceChildren();for(let d=1;d<=24;d++){
   const status=napAllapot(d),enabled=nyithato(d);
   const b=document.createElement('button');b.type='button';b.className='door '+status+(d===24?' special':'');b.disabled=!enabled;
@@ -391,22 +501,50 @@ function render(){grid.replaceChildren();for(let d=1;d<=24;d++){
   const number=document.createElement('span');number.className='num';number.textContent=d;
   const ornament=document.createElementNS('http://www.w3.org/2000/svg','svg');ornament.setAttribute('class','flourish');ornament.setAttribute('viewBox','0 0 50 15');ornament.setAttribute('aria-hidden','true');ornament.innerHTML='<path d="M2 8 H15 Q21 0 25 8 Q29 16 35 8 H48 M11 4 Q17 12 22 8 M39 4 Q33 12 28 8" fill="none" stroke-width="1.3" stroke-linecap="round"/><circle cx="25" cy="8" r="1.7" fill="none" stroke-width="1.1"/>';
   b.append(symbol,number,ornament);ablakStilus(b,d);
-  b.setAttribute('aria-label',`December ${d}. ${status==='today'?'Mai ablak, megnyitás':status==='past'?'Korábbi nap, megnyitás':(enabled?'Tesztüzem, megnyitás':'Még nem nyitható')}`);
+  b.setAttribute('aria-label',`December ${d}. ${d===24&&dec24Megnyithato()&&!dec24Teljes()?'Előnézet, megnyitás':status==='today'?'Mai ablak, megnyitás':status==='past'?'Korábbi nap, megnyitás':(enabled?'Tesztüzem, megnyitás':'Még nem nyitható')}`);
   if(enabled)b.addEventListener('click',()=>show(d));grid.append(b);
 }}
-function show(d){if(!unlocked||!nyithato(d))return;active=d;previousFocus=document.activeElement;document.getElementById('modal-title').textContent=`December ${d}.`;const photo=document.getElementById('photo'),story=document.getElementById('modal-story'),media=document.getElementById('media-holder');photo.replaceChildren();media.replaceChildren();const item=NAPI_TARTALOM[d]||{};if(item.image){const img=document.createElement('img');img.src=item.image;img.alt=`December ${d}. családi fényképe`;img.onerror=()=>{photo.textContent='A kép nem tölthető be. Ellenőrizd a kódban megadott linket.'};photo.append(img);}else photo.textContent='Ide kerül a családi fénykép';story.hidden=!item.story;story.textContent=item.story||'';if(item.media){const a=document.createElement('a');a.href=item.media;a.target='_blank';a.rel='noopener noreferrer';a.className='mediaLink';a.textContent='▶ Hangüzenet vagy videó megnyitása';media.append(a);}overlay.classList.add('open');document.body.classList.add('modal-open');document.getElementById('main').inert=true;document.getElementById('close').focus();}
+function dec24Galeria(holder,item){
+  if(!Array.isArray(item.gallery)||!item.gallery[0])return;
+  const gallery=document.createElement('div');gallery.className='dec24-gallery';
+  const cover=document.createElement('button');cover.type='button';cover.className='gallery-cover';cover.disabled=!dec24Kattinthato();cover.setAttribute('aria-expanded','false');cover.setAttribute('aria-controls','dec24-gallery-more');
+  const first=document.createElement('img');first.src=item.gallery[0];first.alt='Karácsonyi galéria – 1. kép';
+  const hint=document.createElement('span');hint.className='gallery-hint';hint.textContent=dec24KattintasSzoveg();
+  cover.append(first,hint);
+  const more=document.createElement('div');more.id='dec24-gallery-more';more.className='gallery-more';more.hidden=true;
+  cover.addEventListener('click',()=>{
+    if(!dec24Kattinthato())return;
+    if(!more.children.length)item.gallery.slice(1,5).forEach((url,i)=>{const img=document.createElement('img');img.src=url;img.alt='Karácsonyi galéria – '+(i+2)+'. kép';more.append(img);});
+    more.hidden=!more.hidden;cover.setAttribute('aria-expanded',String(!more.hidden));
+    hint.textContent=more.hidden?'Kattints a képre az ajándékok megtekintéséhez!':'Kattints a képre az ajándékok becsukásához!';
+  });
+  gallery.append(cover,more);holder.append(gallery);
+}
+function show(d){if(!unlocked||!nyithato(d))return;active=d;previousFocus=document.activeElement;document.getElementById('modal-title').textContent=`December ${d}.`;const photo=document.getElementById('photo'),story=document.getElementById('modal-story'),media=document.getElementById('media-holder');photo.replaceChildren();media.replaceChildren();const item=NAPI_TARTALOM[d]||{};if(d===24&&!dec24Teljes()){
+  story.hidden=true;story.textContent='';
+  const img=document.createElement('img');img.src=item.gallery[0];img.alt='Karácsonyi előnézet';img.style.aspectRatio='16/9';img.style.objectFit='contain';
+  img.onerror=()=>{photo.textContent='A kép nem tölthető be. Ellenőrizd a kódban megadott linket.'};photo.append(img);
+  const hint=document.createElement('p');hint.className='dec24-preview-hint';hint.textContent=dec24KattintasSzoveg();media.append(hint);
+}else{if(item.image){const img=document.createElement('img');img.src=item.image;img.alt=`December ${d}. családi fényképe`;img.onerror=()=>{photo.textContent='A kép nem tölthető be. Ellenőrizd a kódban megadott linket.'};photo.append(img);}else photo.textContent='Ide kerül a családi fénykép';story.hidden=!item.story;story.textContent=item.story||'';if(d===24)dec24Galeria(media,item);if(item.media){const a=document.createElement('a');a.href=item.media;a.target='_blank';a.rel='noopener noreferrer';a.className='mediaLink';a.textContent='▶ Hangüzenet vagy videó megnyitása';media.append(a);}}overlay.classList.add('open');document.body.classList.add('modal-open');document.getElementById('main').inert=true;document.getElementById('close').focus();}
 function close(){overlay.classList.remove('open');document.body.classList.remove('modal-open');document.getElementById('main').inert=false;active=null;if(previousFocus)previousFocus.focus();}
-document.getElementById('close').addEventListener('click',close);overlay.addEventListener('click',e=>{if(e.target===overlay)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active!==null)close();if(e.key==='Tab'&&active!==null){e.preventDefault();document.getElementById('close').focus();}});
+document.getElementById('close').addEventListener('click',close);overlay.addEventListener('click',e=>{if(e.target===overlay)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active!==null)close();if(e.key==='Tab'&&active!==null){const cover=active===24?document.querySelector('.dec24-gallery .gallery-cover:not(:disabled)'):null;e.preventDefault();const closeButton=document.getElementById('close');if(cover)(document.activeElement===closeButton?cover:closeButton).focus();else closeButton.focus();}});
 // Csak valódi napváltáskor építjük újra a rácsot, így nem indul újra a belépő animáció.
-let lastDayState=Array.from({length:24},(_,i)=>napAllapot(i+1)).join('|')+'|'+nyitottAblakMod();
+let lastDec24Teljes=dec24Teljes();
+let lastDec24Kattintas=dec24Kattinthato();
+let lastDayState=Array.from({length:24},(_,i)=>napAllapot(i+1)).join('|')+'|'+nyitottAblakMod()+'|'+dec24Elozetes()+'|'+dec24Megnyithato()+'|'+dec24Teljes();
 render();
 setInterval(()=>{
-  const currentDayState=Array.from({length:24},(_,i)=>napAllapot(i+1)).join('|')+'|'+nyitottAblakMod();
+  const currentDayState=Array.from({length:24},(_,i)=>napAllapot(i+1)).join('|')+'|'+nyitottAblakMod()+'|'+dec24Elozetes()+'|'+dec24Megnyithato()+'|'+dec24Teljes();
   if(currentDayState!==lastDayState){
     lastDayState=currentDayState;
     render();
     if(active!==null&&!nyithato(active))close();
   }
+  if(active===24&&(lastDec24Teljes!==dec24Teljes()||lastDec24Kattintas!==dec24Kattinthato())){
+    const focus=previousFocus;show(24);previousFocus=focus;
+  }
+  lastDec24Teljes=dec24Teljes();
+  lastDec24Kattintas=dec24Kattinthato();
 },10000);
 </script><script>(()=>{const dates=['2026-11-29','2026-12-06','2026-12-13','2026-12-20'].map(d=>Date.parse(d+'T00:00:00+01:00'));function update(){const now=Date.now();document.querySelectorAll('.adv-only').forEach(root=>dates.forEach((d,i)=>{const lit=now>=d;root.querySelector('[data-flame="'+i+'"]').style.display=lit?'':'none';root.querySelector('[data-label="'+i+'"]').setAttribute('fill',lit?'#ffdfa1':'#e0e5df');}));}const panel=document.querySelector('#gate .panel'),box=panel.querySelector('.adv-only'),gate=document.getElementById('gate');function fit(){if(gate.hidden)return;box.style.setProperty('--adv-height','110px');const available=gate.clientHeight-16;let excess=panel.offsetHeight-available;box.style.setProperty('--adv-height',Math.max(20,110-Math.max(0,excess)-2)+'px');}update();fit();setInterval(update,1000);document.addEventListener('visibilitychange',update);window.addEventListener('resize',fit);window.addEventListener('pageshow',()=>{update();fit();});if(document.fonts)document.fonts.ready.then(fit);})();</script><script>
 // Független idézet-teszt: true = az idézet azonnal látható.
