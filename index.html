@@ -432,10 +432,10 @@ Mert a karácsony igazi varázsa nem abban rejlik, hogy mi kerül a fa alá, han
 Békés, boldog, szeretetben gazdag karácsonyt! 🎄✨`,
     gallery: [
         "kepek/ajandek.jpg",
-        "kepek/dec24_2.jpg",
-        "kepek/dec24_3.jpg",
-        "kepek/dec24_4.jpg",
-        "kepek/dec24_5.jpg"
+        "ajandekutalvanyok/Dia1.jpg",
+        "ajandekutalvanyok/Dia2.jpg",
+        "ajandekutalvanyok/Dia3.jpg",
+        "ajandekutalvanyok/Dia4.jpg"
     ],
     media: ""
 },
@@ -490,7 +490,7 @@ function ablakStilus(b,d){
 const DEC24_TESZT_MOD = false; // Éles használathoz false.
 function dec24Megnyithato(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-18T00:00:00+01:00');}
 function dec24Teljes(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-24T00:00:00+01:00');}
-function dec24Kattinthato(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-24T10:00:00+01:00');}
+function dec24Kattinthato(){return DEC24_TESZT_MOD || Date.now()>=Date.parse('2026-12-24T00:00:00+01:00');}
 function dec24KattintasSzoveg(){return dec24Kattinthato()?'Kattints a képre az ajándékok megtekintéséhez!':' December 24. - én kattints a képre az ajándékok megtekintéséhez!';}
 function nyithato(d){return (d===24&&dec24Megnyithato()) || nyitottAblakMod() || TESZT_MOD || napAllapot(d)!=='future';}
 function render(){grid.replaceChildren();for(let d=1;d<=24;d++){
